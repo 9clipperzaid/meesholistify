@@ -4,7 +4,7 @@
 export const siteConfig = {
   name: 'Listing Desk',
   /** Production URL, no trailing slash. Used for canonical URLs, Open Graph and sitemap. */
-  url: 'https://www.example.com',
+  url: 'https://meesholistify.onrender.com',
   /** Accent colour. Keep both values in sync (hex for meta tags, "R G B" for Tailwind). */
   accentHex: '#F26B1D',
   accentRgb: '242 107 29',

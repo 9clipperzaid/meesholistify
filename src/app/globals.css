@@ -1,0 +1,43 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 5rem;
+    -webkit-text-size-adjust: 100%;
+  }
+  body {
+    @apply bg-canvas font-sans text-neutral-900 antialiased dark:bg-neutral-950 dark:text-neutral-100;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+}
+
+@layer components {
+  .focus-ring {
+    @apply focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-accent focus-visible:ring-offset-2 focus-visible:ring-offset-canvas dark:focus-visible:ring-offset-neutral-950;
+  }
+  .card {
+    @apply rounded-card border border-black/5 bg-white shadow-soft dark:border-white/10 dark:bg-neutral-900;
+  }
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full bg-neutral-900 font-semibold text-white transition hover:bg-neutral-700 focus-ring disabled:cursor-not-allowed disabled:opacity-40 dark:bg-white dark:text-neutral-900 dark:hover:bg-neutral-200;
+  }
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-full border border-black/10 bg-white px-4 py-2 text-sm font-medium transition hover:bg-neutral-50 focus-ring disabled:opacity-40 dark:border-white/15 dark:bg-neutral-800 dark:hover:bg-neutral-700;
+  }
+  .nav-link {
+    @apply rounded-full px-3 py-2 text-sm font-medium text-neutral-700 hover:bg-black/5 hover:text-neutral-900 focus-ring dark:text-neutral-300 dark:hover:bg-white/10 dark:hover:text-white;
+  }
+  .pill-label {
+    @apply inline-flex items-center rounded-full bg-accent/10 px-3 py-1 text-xs font-semibold uppercase tracking-wide text-accent;
+  }
+  .section-title {
+    @apply text-3xl font-bold tracking-tight md:text-4xl;
+  }
+}

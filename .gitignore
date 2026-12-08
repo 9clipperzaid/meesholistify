@@ -1,0 +1,12 @@
+node_modules
+.next
+out
+next-env.d.ts
+*.tsbuildinfo
+public/pdf.worker.min.mjs
+.vercel
+.env*.local
+.env
+
+# Old copy of the original extension (replaced by extension/)
+ListFill-extension/

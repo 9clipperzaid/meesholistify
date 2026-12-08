@@ -1,0 +1,17 @@
+{
+  "manifest_version": 3,
+  "name": "Listing Desk – Meesho Listing Autofill",
+  "version": "1.0.0",
+  "description": "Save Meesho listing forms as templates in your Listing Desk account and fill them again in one click.",
+  "permissions": ["storage", "activeTab", "scripting"],
+  "host_permissions": ["https://*.supabase.co/*"],
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Listing Desk"
+  },
+  "icons": {
+    "16": "icons/icon16.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  }
+}

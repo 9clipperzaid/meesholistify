@@ -10,3 +10,4 @@ public/pdf.worker.min.mjs
 
 # Old copy of the original extension (replaced by extension/)
 ListFill-extension/
+public/listing-desk-extension.zip

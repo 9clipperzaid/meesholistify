@@ -17,6 +17,14 @@ export const siteConfig = {
   whatsappCommunity: 'https://chat.whatsapp.com/your-invite-code',
   city: 'Your City',
 
+  /**
+   * Chrome Web Store page of the extension. Leave empty until it is published there:
+   * the site then offers the extension as a ZIP download with install steps instead.
+   */
+  chromeStoreUrl: '',
+  /** The extension ZIP the build makes from extension/ (scripts/zip-extension.mjs). */
+  extensionZip: '/listing-desk-extension.zip',
+
   /** Shown in the footer. Keeps it clear this is an independent tool. */
   disclaimer:
     'Listing Desk is an independent tool and is not affiliated with, endorsed by or sponsored by Meesho, Flipkart or Amazon. All trademarks belong to their owners.',

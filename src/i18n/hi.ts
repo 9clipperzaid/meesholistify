@@ -364,6 +364,9 @@ const hi: Dict = {
       yes: 'टिक है',
       no: 'टिक नहीं है',
       getExtension: 'Chrome एक्सटेंशन पाएँ',
+      addToChrome: 'Chrome में जोड़ें',
+      downloadExtension: 'एक्सटेंशन डाउनलोड करें',
+      howToInstall: 'इंस्टॉल कैसे करें',
       extensionHint: 'इन टेम्पलेट को एक क्लिक में अपने Meesho लिस्टिंग फॉर्म में भरें।',
       fields: {
         title: 'प्रोडक्ट का नाम',

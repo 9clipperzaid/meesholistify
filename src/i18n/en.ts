@@ -375,6 +375,9 @@ const en = {
       yes: 'Ticked',
       no: 'Not ticked',
       getExtension: 'Get the Chrome extension',
+      addToChrome: 'Add to Chrome',
+      downloadExtension: 'Download extension',
+      howToInstall: 'How to install',
       extensionHint: 'Fill these templates into your Meesho listing form in one click.',
       fields: {
         title: 'Product name',

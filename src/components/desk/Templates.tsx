@@ -1,6 +1,8 @@
 'use client';
 
 import Link from 'next/link';
+import { useRouter } from 'next/navigation';
+import { siteConfig } from '@/config/site';
 import { useEffect, useState } from 'react';
 import { fmt, useApp } from '@/components/providers/Providers';
 import { TEMPLATE_FIELDS, WIDE_FIELDS, useDesk, type TemplateField } from '@/lib/desk/store';
@@ -11,6 +13,7 @@ export const newTemplateId = () => 't' + Date.now().toString(36) + Math.random()
 export function Templates() {
   const { t } = useApp();
   const d = t.desk.templates;
+  const router = useRouter();
   const { state, update } = useDesk();
   const { toast, confirm } = useDeskUI();
   const [cur, setCur] = useState<string | null>(null);
@@ -65,9 +68,25 @@ export function Templates() {
       />
       <p className="mb-5 flex flex-wrap items-center gap-x-3 gap-y-1 rounded-2xl bg-accent/10 px-4 py-3 text-sm">
         <span>{d.extensionHint}</span>
-        <Link href="/extension/" className="rounded font-semibold text-accent underline focus-ring">
-          {d.getExtension} →
-        </Link>
+        {siteConfig.chromeStoreUrl ? (
+          <a href={siteConfig.chromeStoreUrl} target="_blank" rel="noopener noreferrer" className="rounded font-semibold text-accent underline focus-ring">
+            {d.addToChrome} →
+          </a>
+        ) : (
+          <>
+            <a
+              href={siteConfig.extensionZip}
+              download
+              onClick={() => setTimeout(() => router.push('/extension/#install'), 400)}
+              className="rounded font-semibold text-accent underline focus-ring"
+            >
+              {d.downloadExtension} ↓
+            </a>
+            <Link href="/extension/#install" className="rounded underline focus-ring">
+              {d.howToInstall}
+            </Link>
+          </>
+        )}
       </p>
       <div className="grid items-start gap-5 lg:grid-cols-[300px_minmax(0,1fr)]">
         <div className="card p-4">
